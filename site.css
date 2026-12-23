@@ -118,6 +118,7 @@ footer p{margin-top:12px}
 .doc ol.num li::marker{font-weight:600;color:var(--link)}
 .doc blockquote{margin-top:16px;padding:16px 24px;background:var(--panel);border-radius:8px;max-width:65ch}
 .doc blockquote p{margin-top:0}
+.doc .paper-fig{max-width:480px;margin-top:24px}
 .note{margin-top:24px;padding:24px;background:var(--panel);border-radius:12px}
 .note>:first-child{margin-top:0}
 .scroll{overflow-x:auto;margin-top:16px}
