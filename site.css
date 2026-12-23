@@ -129,7 +129,7 @@ h1{font-size:48px;line-height:52px}h2{font-size:36px;line-height:40px}
 .lede{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;padding-top:48px}
 .hero .text{padding-bottom:64px}
 .show{height:auto;min-height:480px}
-.show .phone{width:280px}.show .paper{width:340px}
+.show .phone{width:50%}.show .paper{width:47%;top:80px}
 main>section{padding:96px 0}
 .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:start}
 .split.wide-r{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
