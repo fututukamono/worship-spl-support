@@ -18,7 +18,7 @@ h1{font-size:36px;line-height:40px}
 h2{font-size:30px;line-height:36px}
 h3{font-size:20px;line-height:28px;letter-spacing:-.01em}
 p,li,dd{text-wrap:pretty}
-p,ul,ol,dl{max-width:65ch}
+p,ul,ol,dl{max-width:56ch}
 strong{font-weight:600}
 
 .night{background:var(--night);color:var(--on-night)}
