@@ -42,6 +42,8 @@ nav a[aria-current]{color:var(--amber);text-decoration:underline;text-decoration
 .fine{font-size:14px;line-height:20px;color:var(--sub);margin-top:12px}
 .night .fine{color:var(--on-night-2)}
 .hero .fine{max-width:36em}
+.offer{font-weight:600;font-size:18px;line-height:28px;margin-top:16px}
+.offer+.fine{margin-top:4px}
 .show{position:relative;display:flex;justify-content:center;height:400px;overflow:hidden}
 .phone{border:8px solid #0f0704;border-radius:40px;overflow:hidden;background:#f2f1f6;box-shadow:0 16px 40px rgba(0,0,0,.35)}
 .phone img{width:100%}
@@ -58,6 +60,8 @@ main>section{padding:64px 0}
 main>section.tint{background:var(--panel)}
 section h2+p,section h2+.pair,section h2+ul,section h2+ol,section h2+dl{margin-top:16px}
 section p+p,section ul+p,section ol+p,section dl+p{margin-top:16px}
+.set{margin-top:64px}
+.set .duo{margin-top:24px}
 .split{display:grid;gap:40px}
 .facts{display:grid;gap:16px;margin-top:24px}
 .facts dt{font-weight:600;font-size:18px;line-height:28px}
@@ -67,6 +71,12 @@ figure figcaption{font-size:14px;line-height:20px;color:var(--sub);margin-top:12
 .phone-fig .phone{max-width:300px}
 .phone-fig .card{max-width:440px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f2f1f6;box-shadow:0 8px 24px rgba(58,31,16,.12)}
 .phone-fig .card img{display:block;width:100%}
+.cases{list-style:none;max-width:none;margin-top:24px}
+.cases li{display:grid;gap:8px;padding:24px 0;border-top:1px solid var(--line)}
+.cases li:last-child{padding-bottom:0}
+.cases p{max-width:52ch}
+.cases p+p{margin-top:8px}
+.cases a{font-weight:600}
 .steps{list-style:none;display:grid;gap:24px;margin-top:24px;max-width:none}
 .steps h3,.duo h3{margin-bottom:4px}
 .steps p{color:var(--sub)}
@@ -134,6 +144,8 @@ h1{font-size:48px;line-height:52px}h2{font-size:36px;line-height:40px}
 .show .phone{width:50%}.show .paper{width:47%;top:80px}
 main>section{padding:96px 0}
 .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:start}
+.cases li{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px}
+.cases h3{font-size:24px;line-height:32px}
 .split.wide-r{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
 .split.wide-l{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
 .split.wide-l .phone-fig{justify-self:center}
