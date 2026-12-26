@@ -5,11 +5,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to Use Worship SPL: Log a Church Service and Share a PDF</title>
-<meta name="description" content="Calibrate your iPhone, set your church’s limit, log a service and share the PDF report. Help for Worship SPL: Church Volume, plus what’s new in each version.">
+<title>How to Calibrate a Decibel Meter App: Worship SPL Guide</title>
+<meta name="description" content="Calibrate the Worship SPL decibel meter app with a sound level meter in 4 steps, then log a church service and share the PDF report.">
 <link rel="canonical" href="https://fututukamono.github.io/worship-spl-support/support.html">
 <meta property="og:site_name" content="Worship SPL">
-<meta property="og:title" content="How to use Worship SPL">
+<meta property="og:title" content="How to calibrate and use Worship SPL">
 <meta property="og:description" content="Calibrate your iPhone, set your church’s limit, log a service and share the PDF report.">
 <meta property="og:url" content="https://fututukamono.github.io/worship-spl-support/support.html">
 <meta property="og:type" content="website">
@@ -24,19 +24,36 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Worship SPL", "item": "https://fututukamono.github.io/worship-spl-support/welcome.html"}, {"@type": "ListItem", "position": 2, "name": "How to use", "item": "https://fututukamono.github.io/worship-spl-support/support.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="night"><div class="in top"><a class="brand" href="welcome.html"><img src="img/icon.png" alt="" width="40" height="40">Worship SPL</a><nav aria-label="Main"><ul><li><a href="welcome.html">About</a></li><li><a href="support.html" aria-current="page">How to use</a></li><li><a href="church-sound-levels.html">Church dB levels</a></li><li><a href="./">Privacy</a></li></ul></nav></div></header>
 <main id="main" class="doc"><div class="in"><div class="col">
-<h1>How to use Worship SPL</h1>
-<p class="lead">Log a service from the mixer, then share one page with your pastor and sound team. It shows the level for each minute, the highest average and the time over your church’s limit.</p>
+<h1>How to calibrate and use Worship SPL</h1>
+<p class="lead">Calibrate your iPhone once with a sound level meter. Then log a service from the mixer and share a one-page report with your pastor and sound team.</p>
 <a class="store" href="https://apps.apple.com/us/app/worship-spl/id6815865409?pt=129178382&amp;ct=site_support&amp;mt=8"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
 <p class="fine">The live level and the running average are free. Logging, reports, Stage Volume Check, Position Correction and inviting your team need a subscription, with a <span class="nb">14-day</span> free trial for new subscribers.</p>
 
+<h2 id="calibrate">How to calibrate the decibel meter app</h2>
+<p>On the home screen, under Setup, open Calibrate with a Sound Level Meter.</p>
+<ol class="num">
+<li>Set your sound level meter to A-weighting and Slow response.</li>
+<li>Play a steady sound, such as <a href="pinknoise.wav">pink noise</a>, and set the volume so the meter reads about 80 dB(A).</li>
+<li>Hold the iPhone next to the meter’s microphone, then tap Measure. The app measures for 10 seconds.</li>
+<li>Enter the level the meter shows, then tap Save Calibration.</li>
+</ol>
+<p>This matches the app to your meter at one test level. It does not correct frequency response, and it applies only to the microphone you calibrated. Without calibration you can still log, but levels are relative and are not compared with your limit.</p>
+
+<h2>How to check the calibration</h2>
+<ul class="list">
+<li><strong>Try a second level.</strong> Turn the same sound down, then compare the app with the meter again. The two readings should fall by about the same amount.</li>
+<li><strong>Don’t use another phone as the reference.</strong> Two phones can agree and both be wrong. Use a sound level meter.</li>
+<li><strong>Calibrate again on a new iPhone.</strong> A calibration works only with the iPhone and the microphone you used.</li>
+</ul>
+
 <h2 id="first-service">Log your first service</h2>
 <ol class="num">
-<li><strong>Calibrate, if you have a sound level meter.</strong> On the home screen, under Setup, open Calibrate with a Sound Level Meter. Set the meter to A-weighting and Slow response. Without calibration you can still log, but levels are relative and are not compared with your limit.</li>
 <li><strong>Set your church’s limit.</strong> Open Service Monitor and enter the limit your church leadership approves. It is an upper limit, not a target. You can also choose “We don’t have one.”</li>
 <li><strong>Tell the app where your mixer is.</strong> Under Setup, open Position Correction and choose “Middle of the main seating area” or “Somewhere else.” Choosing is free. Measuring a correction needs a subscription.</li>
 <li><strong>Tap Start Logging before the service.</strong> Leave the iPhone at the mixer with the app open. The screen stays on. If you lock the iPhone or switch to another app, measuring stops until you come back.</li>
@@ -74,7 +91,7 @@
 <h3>The app doesn’t hear anything</h3>
 <p>Open the iPhone’s Settings, find Worship SPL (under Apps on newer versions of iOS), then turn on Microphone. If the app says the microphone stopped, a call, Siri or another app may be using it. Measuring resumes when it is free again.</p>
 <h3>The level says “Relative dB(A)”</h3>
-<p>The iPhone is not calibrated yet, or the calibration was made on a different iPhone or with a different microphone. Calibrate this iPhone once with a sound level meter.</p>
+<p>The iPhone is not calibrated yet, or the calibration was made on a different iPhone or with a different microphone. <a href="#calibrate">Calibrate this iPhone</a> once with a sound level meter.</p>
 <h3>I subscribed, but the features are locked</h3>
 <p>Tap Restore Purchases on the subscription screen. With the same Apple Account, it works after a new iPhone or a reinstall.</p>
 <h3>How do I cancel the subscription?</h3>
@@ -137,7 +154,7 @@
 
 </div></div></main>
 <footer><div class="in">
-<nav aria-label="Footer"><ul><li><a href="welcome.html">About the app</a></li><li><a href="support.html">How to use</a></li><li><a href="church-sound-levels.html">Church dB levels</a></li><li><a href="./">Privacy Policy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li><li><a href="mailto:contact@da-win.net">contact@da-win.net</a></li></ul></nav>
+<nav aria-label="Footer"><ul><li><a href="welcome.html">Church decibel meter app</a></li><li><a href="support.html">How to use</a></li><li><a href="church-sound-levels.html">Church dB levels</a></li><li><a href="./">Privacy Policy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li><li><a href="mailto:contact@da-win.net">contact@da-win.net</a></li></ul></nav>
 <p>Worship SPL: Church Volume is made by Daisuke Aiba. Apple, the Apple logo and iPhone are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
 </div></footer>
 </body>
